@@ -16,7 +16,7 @@ jobs:
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v7
         with: { node-version: 24 }
-      - run: node --test tests/
+      - run: npm test
       - id: paginas
         uses: actions/configure-pages@v6
       - name: Recuperar los datos ya publicados

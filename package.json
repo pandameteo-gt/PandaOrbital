@@ -5,7 +5,7 @@
   "type": "module",
   "description": "PandaOrbital: rastreador de satélites y calculador de pasos. MeteoPanda, Guatemala.",
   "scripts": {
-    "test": "node --test tests/",
+    "test": "node --test \"tests/*.test.mjs\"",
     "servir": "node tools/servir.mjs",
     "vendor": "node tools/empaquetar-vendor.mjs",
     "catalogos": "node tools/actualizar-catalogos.mjs"
