@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.csv -text
+tests/referencias/* -text
+*.webp binary
+*.woff2 binary

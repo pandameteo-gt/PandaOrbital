@@ -1,0 +1,39 @@
+name: Actualizar datos y publicar
+on:
+  push: { branches: [main] }
+  schedule: [{ cron: '17 */4 * * *' }]
+  workflow_dispatch:
+    inputs:
+      reanudar: { description: 'Reanudar CelesTrak tras revisar un bloqueo', type: boolean, default: false }
+permissions: { contents: read, pages: write, id-token: write }
+concurrency: { group: pages, cancel-in-progress: false }
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment: { name: github-pages, url: '${{ steps.sitio.outputs.page_url }}' }
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with: { node-version: 24 }
+      - run: node --test tests/
+      - id: paginas
+        uses: actions/configure-pages@v6
+      - name: Recuperar los datos ya publicados
+        run: node tools/restaurar-publicado.mjs "$BASE"
+        env: { BASE: '${{ steps.paginas.outputs.base_url }}' }
+      - name: Actualizar desde CelesTrak (una consulta por grupo, sin reintentos)
+        id: datos
+        run: |
+          if node tools/actualizar-catalogos.mjs $REANUDAR; then echo "bien=si" >> "$GITHUB_OUTPUT"; else c=$?; [ "$c" = 3 ] || exit "$c"; echo "bien=no" >> "$GITHUB_OUTPUT"; fi
+        env: { REANUDAR: "${{ inputs.reanudar && '--reanudar' || '' }}" }
+      - run: mkdir _sitio && cp -r index.html css js img fuentes data LICENSES.txt _sitio/ && touch _sitio/.nojekyll
+      - uses: actions/upload-pages-artifact@v5
+        with: { path: _sitio }
+      - id: sitio
+        uses: actions/deploy-pages@v5
+      - name: Avisar si CelesTrak no respondió bien
+        if: steps.datos.outputs.bien == 'no'
+        run: |
+          echo "::error::Consultas a CelesTrak detenidas. El sitio conserva la última descarga válida. Revisa data/orbital/manifiesto.json antes de reanudar."
+          exit 1

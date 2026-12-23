@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>PandaOrbital</title>
+<meta name="description" content="PandaOrbital: rastreador de satélites y calculador de pasos potencialmente visibles desde Guatemala y el mundo, con datos orbitales reales de CelesTrak. MeteoPanda.">
+<meta name="theme-color" content="#0B132B">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://api.open-meteo.com; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta property="og:title" content="PandaOrbital"><meta property="og:description" content="¿Qué satélite pasa hoy sobre ti? Pasos calculados con datos orbitales reales."><meta property="og:image" content="https://pandameteo-gt.github.io/PandaOrbital/img/bienvenida.webp">
+<link rel="icon" href="img/panda.webp"><link rel="stylesheet" href="css/estilo.css">
+</head><body>
+<header id="cabeza">
+ <button id="marca" aria-label="PandaOrbital: volver a la bienvenida"><img src="img/panda.webp" width="38" height="38" alt=""><span>PandaOrbital</span></button>
+ <nav id="nav" aria-label="Secciones"><a href="#pasos">Pasos</a><a href="#mapa">Mapa</a><a href="#aprende">Aprende</a><a href="#fuentes">Fuentes</a></nav>
+ <button id="lugarBtn" aria-haspopup="dialog"><svg width="14" height="18" viewBox="0 0 14 18" aria-hidden="true"><path d="M7 0a7 7 0 0 0-7 7c0 5 7 11 7 11s7-6 7-11a7 7 0 0 0-7-7zm0 9.6A2.6 2.6 0 1 1 7 4.400a2.600 2.600 0 0 1 0 5.200z" fill="currentColor"/></svg><span id="lugarN"></span><small id="reloj"></small></button>
+</header>
+<p id="alerta" role="status" hidden></p>
+<main>
+ <section id="v-pasos" class="vista" hidden></section>
+ <section id="v-mapa" class="vista" hidden></section>
+ <section id="v-aprende" class="vista texto" hidden></section>
+ <section id="v-fuentes" class="vista texto" hidden></section>
+</main>
+<div id="aviso" role="status" hidden></div>
+<dialog id="dLugar" aria-labelledby="dLugarT"></dialog>
+<dialog id="dImporta" aria-labelledby="dImportaT"></dialog>
+<div id="bienvenida" role="region" aria-label="Bienvenida">
+ <div id="escena"><img src="img/bienvenida.webp" width="1672" height="941" alt="CosmoPanda, un panda con capa azul marino y bordes dorados, mira por su telescopio hacia el cielo del lago de Atitlán mientras cruza un satélite.">
+  <svg viewBox="0 0 1672 941" aria-hidden="true"><defs><linearGradient id="estela" gradientUnits="userSpaceOnUse" x1="560" y1="430" x2="1290" y2="30"><stop offset="0" stop-color="#FFF4DE" stop-opacity="0"/><stop offset=".6" stop-color="#FFE2A6" stop-opacity=".75"/><stop offset="1" stop-color="#FFF4DE" stop-opacity="0"/></linearGradient><radialGradient id="brillo"><stop offset="0" stop-color="#fff"/><stop offset=".25" stop-color="#FFF4DE" stop-opacity=".8"/><stop offset="1" stop-color="#FFE2A6" stop-opacity="0"/></radialGradient></defs>
+   <path id="ruta" d="M560 430Q800 130 1290 30" fill="none" stroke="url(#estela)" stroke-width="2.500" pathLength="1"/><circle id="sat" r="13" fill="url(#brillo)"/></svg></div>
+ <div id="velo"></div>
+ <div id="saludo"><p id="presenta">MeteoPanda presenta</p><h1>PandaOrbital</h1><p id="lema">Descubre qué satélites cruzan tu cielo, cuándo y hacia dónde mirar.</p>
+  <p id="invita">Posiciones y pasos calculados con elementos orbitales reales de CelesTrak, desde Guatemala o cualquier lugar del mundo.</p>
+  <button id="comenzar" class="oro">Comenzar exploración</button><p id="vivo" role="status"></p></div>
+ <footer id="pie"><p>Desarrollado por Joel Ixcamparij · MeteoPanda · Guatemala, 2026</p><p><a href="https://pandameteo-gt.github.io/CosmoPanda/">CosmoPanda</a><a href="https://pandameteo-gt.github.io/PandaInterplanetario/">Cosmo Explorer</a></p></footer>
+</div>
+<noscript><p class="sinjs">PandaOrbital necesita JavaScript para calcular las órbitas. Actívalo y recarga la página.</p></noscript>
+<script type="module" src="js/app.js"></script>
+</body></html>

@@ -1,0 +1,71 @@
+{
+ "version": 1,
+ "grupos": {
+  "stations": {
+   "archivo": "stations.csv",
+   "url": "https://celestrak.org/NORAD/elements/gp.php?GROUP=stations&FORMAT=csv",
+   "descargado": "2026-12-23T17:13:15.262Z",
+   "cuenta": 17,
+   "epocaMin": "2026-12-23T03:04:59.873664",
+   "epocaMax": "2026-12-23T06:03:40.942080",
+   "sha256": "1c254bb80a20fd5b61b1c022e878ac9b9d34be1121748c87bff28ef6845352ed"
+  },
+  "visual": {
+   "archivo": "visual.csv",
+   "url": "https://celestrak.org/NORAD/elements/gp.php?GROUP=visual&FORMAT=csv",
+   "descargado": "2026-12-23T17:13:17.986Z",
+   "cuenta": 155,
+   "epocaMin": "2026-12-20T18:49:27.827040",
+   "epocaMax": "2026-12-23T13:58:47.142912",
+   "sha256": "59d37df78442cb73e5f21a0cce40236828456e6d7bbb2ed93cd3001ab99df765"
+  },
+  "weather": {
+   "archivo": "weather.csv",
+   "url": "https://celestrak.org/NORAD/elements/gp.php?GROUP=weather&FORMAT=csv",
+   "descargado": "2026-12-23T17:13:20.698Z",
+   "cuenta": 74,
+   "epocaMin": "2026-12-21T09:31:48.243360",
+   "epocaMax": "2026-12-23T12:47:24.655200",
+   "sha256": "4467558ca44d9de9bfeba225c5975e37eba6eb5cb398a6a1b2c7559598d067d0"
+  },
+  "gnss": {
+   "archivo": "gnss.csv",
+   "url": "https://celestrak.org/NORAD/elements/gp.php?GROUP=gnss&FORMAT=csv",
+   "descargado": "2026-12-23T17:13:23.391Z",
+   "cuenta": 154,
+   "epocaMin": "2026-12-03T06:52:02.483040",
+   "epocaMax": "2026-12-23T13:53:58.985088",
+   "sha256": "ad91aaac3c69ce69aa2eb5c29e9c0593bf72b45428b9c404abd5b5bb1925443f"
+  },
+  "resource": {
+   "archivo": "resource.csv",
+   "url": "https://celestrak.org/NORAD/elements/gp.php?GROUP=resource&FORMAT=csv",
+   "descargado": "2026-12-23T17:13:26.089Z",
+   "cuenta": 166,
+   "epocaMin": "2026-12-16T02:20:44.339424",
+   "epocaMax": "2026-12-23T13:36:55.221984",
+   "sha256": "aa61438316a826dc929ce6ca1b9de66756ac63dd3e4363aad96a0f0a153c257e"
+  },
+  "science": {
+   "archivo": "science.csv",
+   "url": "https://celestrak.org/NORAD/elements/gp.php?GROUP=science&FORMAT=csv",
+   "descargado": "2026-12-23T17:13:28.797Z",
+   "cuenta": 44,
+   "epocaMin": "2026-12-20T22:10:59.958912",
+   "epocaMax": "2026-12-25T18:43:02.978112",
+   "sha256": "afa2b8a35458548c3c92b80bd5ecd50b512ef683035b28a928bc08f1865775ff"
+  },
+  "starlink": {
+   "archivo": "starlink.csv",
+   "url": "https://celestrak.org/NORAD/elements/gp.php?GROUP=starlink&FORMAT=csv",
+   "descargado": "2026-12-23T17:13:32.404Z",
+   "cuenta": 11137,
+   "epocaMin": "2026-12-14T12:51:04.654656",
+   "epocaMax": "2026-12-23T14:00:01.999008",
+   "sha256": "d57f70daa50bba8bacb5a4ba124f0a586c51a684d7fc07c72d3c5084dc8ab608"
+  }
+ },
+ "fuente": "CelesTrak",
+ "politica": "https://celestrak.org/usage-policy.php",
+ "revisado": "2026-12-23T17:13:32.409Z"
+}

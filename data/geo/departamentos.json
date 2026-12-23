@@ -1,0 +1,159 @@
+{
+ "fuente": "GeoNames (geonames.org), CC BY 4.0; altitud del modelo digital de elevación de GeoNames",
+ "lugares": [
+  {
+   "departamento": "Alta Verapaz",
+   "cabecera": "Cobán",
+   "lat": 15.47025,
+   "lon": -90.37455,
+   "alt": 1326
+  },
+  {
+   "departamento": "Baja Verapaz",
+   "cabecera": "Salamá",
+   "lat": 15.1021,
+   "lon": -90.31906,
+   "alt": 936
+  },
+  {
+   "departamento": "Chimaltenango",
+   "cabecera": "Chimaltenango",
+   "lat": 14.65881,
+   "lon": -90.8216,
+   "alt": 1795
+  },
+  {
+   "departamento": "Chiquimula",
+   "cabecera": "Chiquimula",
+   "lat": 14.8009,
+   "lon": -89.54641,
+   "alt": 400
+  },
+  {
+   "departamento": "El Progreso",
+   "cabecera": "Guastatoya",
+   "lat": 14.85442,
+   "lon": -90.06991,
+   "alt": 520
+  },
+  {
+   "departamento": "Escuintla",
+   "cabecera": "Escuintla",
+   "lat": 14.30097,
+   "lon": -90.78816,
+   "alt": 349
+  },
+  {
+   "departamento": "Guatemala",
+   "cabecera": "Ciudad de Guatemala",
+   "lat": 14.64072,
+   "lon": -90.51327,
+   "alt": 1508
+  },
+  {
+   "departamento": "Huehuetenango",
+   "cabecera": "Huehuetenango",
+   "lat": 15.32097,
+   "lon": -91.47001,
+   "alt": 1907
+  },
+  {
+   "departamento": "Izabal",
+   "cabecera": "Puerto Barrios",
+   "lat": 15.72724,
+   "lon": -88.59787,
+   "alt": 6
+  },
+  {
+   "departamento": "Jalapa",
+   "cabecera": "Jalapa",
+   "lat": 14.63542,
+   "lon": -89.99112,
+   "alt": 1360
+  },
+  {
+   "departamento": "Jutiapa",
+   "cabecera": "Jutiapa",
+   "lat": 14.28491,
+   "lon": -89.88798,
+   "alt": 871
+  },
+  {
+   "departamento": "Petén",
+   "cabecera": "Flores",
+   "lat": 16.92258,
+   "lon": -89.89941,
+   "alt": 121
+  },
+  {
+   "departamento": "Quetzaltenango",
+   "cabecera": "Quetzaltenango",
+   "lat": 14.84462,
+   "lon": -91.52316,
+   "alt": 2351
+  },
+  {
+   "departamento": "Quiché",
+   "cabecera": "Santa Cruz del Quiché",
+   "lat": 15.02995,
+   "lon": -91.14876,
+   "alt": 1979
+  },
+  {
+   "departamento": "Retalhuleu",
+   "cabecera": "Retalhuleu",
+   "lat": 14.53575,
+   "lon": -91.67848,
+   "alt": 241
+  },
+  {
+   "departamento": "Sacatepéquez",
+   "cabecera": "Antigua Guatemala",
+   "lat": 14.55636,
+   "lon": -90.7332,
+   "alt": 1583
+  },
+  {
+   "departamento": "San Marcos",
+   "cabecera": "San Marcos",
+   "lat": 14.96437,
+   "lon": -91.79486,
+   "alt": 2380
+  },
+  {
+   "departamento": "Santa Rosa",
+   "cabecera": "Cuilapa",
+   "lat": 14.27537,
+   "lon": -90.29865,
+   "alt": 983
+  },
+  {
+   "departamento": "Sololá",
+   "cabecera": "Sololá",
+   "lat": 14.7707,
+   "lon": -91.18344,
+   "alt": 2044
+  },
+  {
+   "departamento": "Suchitepéquez",
+   "cabecera": "Mazatenango",
+   "lat": 14.53412,
+   "lon": -91.50311,
+   "alt": 373
+  },
+  {
+   "departamento": "Totonicapán",
+   "cabecera": "Totonicapán",
+   "lat": 14.91188,
+   "lon": -91.36054,
+   "alt": 2499
+  },
+  {
+   "departamento": "Zacapa",
+   "cabecera": "Zacapa",
+   "lat": 14.96867,
+   "lon": -89.52732,
+   "alt": 232
+  }
+ ]
+}
